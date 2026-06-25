@@ -1,0 +1,6 @@
+USE hotel_project_db;
+
+ALTER TABLE hotels
+    ADD COLUMN IF NOT EXISTS latitude DECIMAL(10, 7) NULL,
+    ADD COLUMN IF NOT EXISTS longitude DECIMAL(10, 7) NULL,
+    ADD COLUMN IF NOT EXISTS place_id VARCHAR(255) NULL;

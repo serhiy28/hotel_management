@@ -1,0 +1,1001 @@
+﻿hotel_name,room_number,room_type,price_per_night,capacity,is_available
+Kyiv Grand Hotel,008,Standard,1650.00,1,true
+Kyiv Grand Hotel,009,Comfort,1697.00,2,true
+Kyiv Grand Hotel,010,Deluxe,1744.00,3,true
+Kyiv Grand Hotel,011,Suite,1791.00,4,true
+Kyiv Grand Hotel,012,Family,1838.00,4,true
+Kyiv Grand Hotel,013,Executive,1885.00,2,true
+Kyiv Grand Hotel,014,Studio,1932.00,3,true
+Kyiv Grand Hotel,015,Panorama Suite,1979.00,5,true
+Lviv Central Residence,008,Standard,1672.00,1,true
+Lviv Central Residence,009,Comfort,1719.00,2,true
+Lviv Central Residence,010,Deluxe,1766.00,3,true
+Lviv Central Residence,011,Suite,1813.00,4,true
+Lviv Central Residence,012,Family,1860.00,4,true
+Lviv Central Residence,013,Executive,1907.00,2,true
+Lviv Central Residence,014,Studio,1954.00,3,true
+Lviv Central Residence,015,Panorama Suite,2001.00,5,true
+Odesa Boutique & Spa,008,Standard,1694.00,1,true
+Odesa Boutique & Spa,009,Comfort,1741.00,2,true
+Odesa Boutique & Spa,010,Deluxe,1788.00,3,true
+Odesa Boutique & Spa,011,Suite,1835.00,4,true
+Odesa Boutique & Spa,012,Family,1882.00,4,true
+Odesa Boutique & Spa,013,Executive,1929.00,2,true
+Odesa Boutique & Spa,014,Studio,1976.00,3,true
+Odesa Boutique & Spa,015,Panorama Suite,2023.00,5,true
+Kharkiv Riverside Suites,008,Standard,1716.00,1,true
+Kharkiv Riverside Suites,009,Comfort,1763.00,2,true
+Kharkiv Riverside Suites,010,Deluxe,1810.00,3,true
+Kharkiv Riverside Suites,011,Suite,1857.00,4,true
+Kharkiv Riverside Suites,012,Family,1904.00,4,true
+Kharkiv Riverside Suites,013,Executive,1951.00,2,true
+Kharkiv Riverside Suites,014,Studio,1998.00,3,true
+Kharkiv Riverside Suites,015,Panorama Suite,2045.00,5,true
+Dnipro Royal Palace,008,Standard,1738.00,1,true
+Dnipro Royal Palace,009,Comfort,1785.00,2,true
+Dnipro Royal Palace,010,Deluxe,1832.00,3,true
+Dnipro Royal Palace,011,Suite,1879.00,4,true
+Dnipro Royal Palace,012,Family,1926.00,4,true
+Dnipro Royal Palace,013,Executive,1973.00,2,true
+Dnipro Royal Palace,014,Studio,2020.00,3,true
+Dnipro Royal Palace,015,Panorama Suite,2067.00,5,true
+Warsaw Grand Hotel,008,Standard,1668.00,1,true
+Warsaw Grand Hotel,009,Comfort,1715.00,2,true
+Warsaw Grand Hotel,010,Deluxe,1762.00,3,true
+Warsaw Grand Hotel,011,Suite,1809.00,4,true
+Warsaw Grand Hotel,012,Family,1856.00,4,true
+Warsaw Grand Hotel,013,Executive,1903.00,2,true
+Warsaw Grand Hotel,014,Studio,1950.00,3,true
+Warsaw Grand Hotel,015,Panorama Suite,1997.00,5,true
+Krakow Central Residence,008,Standard,1690.00,1,true
+Krakow Central Residence,009,Comfort,1737.00,2,true
+Krakow Central Residence,010,Deluxe,1784.00,3,true
+Krakow Central Residence,011,Suite,1831.00,4,true
+Krakow Central Residence,012,Family,1878.00,4,true
+Krakow Central Residence,013,Executive,1925.00,2,true
+Krakow Central Residence,014,Studio,1972.00,3,true
+Krakow Central Residence,015,Panorama Suite,2019.00,5,true
+Gdansk Boutique & Spa,008,Standard,1712.00,1,true
+Gdansk Boutique & Spa,009,Comfort,1759.00,2,true
+Gdansk Boutique & Spa,010,Deluxe,1806.00,3,true
+Gdansk Boutique & Spa,011,Suite,1853.00,4,true
+Gdansk Boutique & Spa,012,Family,1900.00,4,true
+Gdansk Boutique & Spa,013,Executive,1947.00,2,true
+Gdansk Boutique & Spa,014,Studio,1994.00,3,true
+Gdansk Boutique & Spa,015,Panorama Suite,2041.00,5,true
+Wroclaw Riverside Suites,008,Standard,1734.00,1,true
+Wroclaw Riverside Suites,009,Comfort,1781.00,2,true
+Wroclaw Riverside Suites,010,Deluxe,1828.00,3,true
+Wroclaw Riverside Suites,011,Suite,1875.00,4,true
+Wroclaw Riverside Suites,012,Family,1922.00,4,true
+Wroclaw Riverside Suites,013,Executive,1969.00,2,true
+Wroclaw Riverside Suites,014,Studio,2016.00,3,true
+Wroclaw Riverside Suites,015,Panorama Suite,2063.00,5,true
+Poznan Royal Palace,008,Standard,1756.00,1,true
+Poznan Royal Palace,009,Comfort,1803.00,2,true
+Poznan Royal Palace,010,Deluxe,1850.00,3,true
+Poznan Royal Palace,011,Suite,1897.00,4,true
+Poznan Royal Palace,012,Family,1944.00,4,true
+Poznan Royal Palace,013,Executive,1991.00,2,true
+Poznan Royal Palace,014,Studio,2038.00,3,true
+Poznan Royal Palace,015,Panorama Suite,2085.00,5,true
+Berlin Grand Hotel,008,Standard,1686.00,1,true
+Berlin Grand Hotel,009,Comfort,1733.00,2,true
+Berlin Grand Hotel,010,Deluxe,1780.00,3,true
+Berlin Grand Hotel,011,Suite,1827.00,4,true
+Berlin Grand Hotel,012,Family,1874.00,4,true
+Berlin Grand Hotel,013,Executive,1921.00,2,true
+Berlin Grand Hotel,014,Studio,1968.00,3,true
+Berlin Grand Hotel,015,Panorama Suite,2015.00,5,true
+Munich Central Residence,008,Standard,1708.00,1,true
+Munich Central Residence,009,Comfort,1755.00,2,true
+Munich Central Residence,010,Deluxe,1802.00,3,true
+Munich Central Residence,011,Suite,1849.00,4,true
+Munich Central Residence,012,Family,1896.00,4,true
+Munich Central Residence,013,Executive,1943.00,2,true
+Munich Central Residence,014,Studio,1990.00,3,true
+Munich Central Residence,015,Panorama Suite,2037.00,5,true
+Hamburg Boutique & Spa,008,Standard,1730.00,1,true
+Hamburg Boutique & Spa,009,Comfort,1777.00,2,true
+Hamburg Boutique & Spa,010,Deluxe,1824.00,3,true
+Hamburg Boutique & Spa,011,Suite,1871.00,4,true
+Hamburg Boutique & Spa,012,Family,1918.00,4,true
+Hamburg Boutique & Spa,013,Executive,1965.00,2,true
+Hamburg Boutique & Spa,014,Studio,2012.00,3,true
+Hamburg Boutique & Spa,015,Panorama Suite,2059.00,5,true
+Cologne Riverside Suites,008,Standard,1752.00,1,true
+Cologne Riverside Suites,009,Comfort,1799.00,2,true
+Cologne Riverside Suites,010,Deluxe,1846.00,3,true
+Cologne Riverside Suites,011,Suite,1893.00,4,true
+Cologne Riverside Suites,012,Family,1940.00,4,true
+Cologne Riverside Suites,013,Executive,1987.00,2,true
+Cologne Riverside Suites,014,Studio,2034.00,3,true
+Cologne Riverside Suites,015,Panorama Suite,2081.00,5,true
+Frankfurt Royal Palace,008,Standard,1774.00,1,true
+Frankfurt Royal Palace,009,Comfort,1821.00,2,true
+Frankfurt Royal Palace,010,Deluxe,1868.00,3,true
+Frankfurt Royal Palace,011,Suite,1915.00,4,true
+Frankfurt Royal Palace,012,Family,1962.00,4,true
+Frankfurt Royal Palace,013,Executive,2009.00,2,true
+Frankfurt Royal Palace,014,Studio,2056.00,3,true
+Frankfurt Royal Palace,015,Panorama Suite,2103.00,5,true
+Paris Grand Hotel,008,Standard,1704.00,1,true
+Paris Grand Hotel,009,Comfort,1751.00,2,true
+Paris Grand Hotel,010,Deluxe,1798.00,3,true
+Paris Grand Hotel,011,Suite,1845.00,4,true
+Paris Grand Hotel,012,Family,1892.00,4,true
+Paris Grand Hotel,013,Executive,1939.00,2,true
+Paris Grand Hotel,014,Studio,1986.00,3,true
+Paris Grand Hotel,015,Panorama Suite,2033.00,5,true
+Lyon Central Residence,008,Standard,1726.00,1,true
+Lyon Central Residence,009,Comfort,1773.00,2,true
+Lyon Central Residence,010,Deluxe,1820.00,3,true
+Lyon Central Residence,011,Suite,1867.00,4,true
+Lyon Central Residence,012,Family,1914.00,4,true
+Lyon Central Residence,013,Executive,1961.00,2,true
+Lyon Central Residence,014,Studio,2008.00,3,true
+Lyon Central Residence,015,Panorama Suite,2055.00,5,true
+Marseille Boutique & Spa,008,Standard,1748.00,1,true
+Marseille Boutique & Spa,009,Comfort,1795.00,2,true
+Marseille Boutique & Spa,010,Deluxe,1842.00,3,true
+Marseille Boutique & Spa,011,Suite,1889.00,4,true
+Marseille Boutique & Spa,012,Family,1936.00,4,true
+Marseille Boutique & Spa,013,Executive,1983.00,2,true
+Marseille Boutique & Spa,014,Studio,2030.00,3,true
+Marseille Boutique & Spa,015,Panorama Suite,2077.00,5,true
+Nice Riverside Suites,008,Standard,1770.00,1,true
+Nice Riverside Suites,009,Comfort,1817.00,2,true
+Nice Riverside Suites,010,Deluxe,1864.00,3,true
+Nice Riverside Suites,011,Suite,1911.00,4,true
+Nice Riverside Suites,012,Family,1958.00,4,true
+Nice Riverside Suites,013,Executive,2005.00,2,true
+Nice Riverside Suites,014,Studio,2052.00,3,true
+Nice Riverside Suites,015,Panorama Suite,2099.00,5,true
+Bordeaux Royal Palace,008,Standard,1792.00,1,true
+Bordeaux Royal Palace,009,Comfort,1839.00,2,true
+Bordeaux Royal Palace,010,Deluxe,1886.00,3,true
+Bordeaux Royal Palace,011,Suite,1933.00,4,true
+Bordeaux Royal Palace,012,Family,1980.00,4,true
+Bordeaux Royal Palace,013,Executive,2027.00,2,true
+Bordeaux Royal Palace,014,Studio,2074.00,3,true
+Bordeaux Royal Palace,015,Panorama Suite,2121.00,5,true
+Rome Grand Hotel,008,Standard,1722.00,1,true
+Rome Grand Hotel,009,Comfort,1769.00,2,true
+Rome Grand Hotel,010,Deluxe,1816.00,3,true
+Rome Grand Hotel,011,Suite,1863.00,4,true
+Rome Grand Hotel,012,Family,1910.00,4,true
+Rome Grand Hotel,013,Executive,1957.00,2,true
+Rome Grand Hotel,014,Studio,2004.00,3,true
+Rome Grand Hotel,015,Panorama Suite,2051.00,5,true
+Milan Central Residence,008,Standard,1744.00,1,true
+Milan Central Residence,009,Comfort,1791.00,2,true
+Milan Central Residence,010,Deluxe,1838.00,3,true
+Milan Central Residence,011,Suite,1885.00,4,true
+Milan Central Residence,012,Family,1932.00,4,true
+Milan Central Residence,013,Executive,1979.00,2,true
+Milan Central Residence,014,Studio,2026.00,3,true
+Milan Central Residence,015,Panorama Suite,2073.00,5,true
+Florence Boutique & Spa,008,Standard,1766.00,1,true
+Florence Boutique & Spa,009,Comfort,1813.00,2,true
+Florence Boutique & Spa,010,Deluxe,1860.00,3,true
+Florence Boutique & Spa,011,Suite,1907.00,4,true
+Florence Boutique & Spa,012,Family,1954.00,4,true
+Florence Boutique & Spa,013,Executive,2001.00,2,true
+Florence Boutique & Spa,014,Studio,2048.00,3,true
+Florence Boutique & Spa,015,Panorama Suite,2095.00,5,true
+Venice Riverside Suites,008,Standard,1788.00,1,true
+Venice Riverside Suites,009,Comfort,1835.00,2,true
+Venice Riverside Suites,010,Deluxe,1882.00,3,true
+Venice Riverside Suites,011,Suite,1929.00,4,true
+Venice Riverside Suites,012,Family,1976.00,4,true
+Venice Riverside Suites,013,Executive,2023.00,2,true
+Venice Riverside Suites,014,Studio,2070.00,3,true
+Venice Riverside Suites,015,Panorama Suite,2117.00,5,true
+Naples Royal Palace,008,Standard,1810.00,1,true
+Naples Royal Palace,009,Comfort,1857.00,2,true
+Naples Royal Palace,010,Deluxe,1904.00,3,true
+Naples Royal Palace,011,Suite,1951.00,4,true
+Naples Royal Palace,012,Family,1998.00,4,true
+Naples Royal Palace,013,Executive,2045.00,2,true
+Naples Royal Palace,014,Studio,2092.00,3,true
+Naples Royal Palace,015,Panorama Suite,2139.00,5,true
+Madrid Grand Hotel,008,Standard,1740.00,1,true
+Madrid Grand Hotel,009,Comfort,1787.00,2,true
+Madrid Grand Hotel,010,Deluxe,1834.00,3,true
+Madrid Grand Hotel,011,Suite,1881.00,4,true
+Madrid Grand Hotel,012,Family,1928.00,4,true
+Madrid Grand Hotel,013,Executive,1975.00,2,true
+Madrid Grand Hotel,014,Studio,2022.00,3,true
+Madrid Grand Hotel,015,Panorama Suite,2069.00,5,true
+Barcelona Central Residence,008,Standard,1762.00,1,true
+Barcelona Central Residence,009,Comfort,1809.00,2,true
+Barcelona Central Residence,010,Deluxe,1856.00,3,true
+Barcelona Central Residence,011,Suite,1903.00,4,true
+Barcelona Central Residence,012,Family,1950.00,4,true
+Barcelona Central Residence,013,Executive,1997.00,2,true
+Barcelona Central Residence,014,Studio,2044.00,3,true
+Barcelona Central Residence,015,Panorama Suite,2091.00,5,true
+Seville Boutique & Spa,008,Standard,1784.00,1,true
+Seville Boutique & Spa,009,Comfort,1831.00,2,true
+Seville Boutique & Spa,010,Deluxe,1878.00,3,true
+Seville Boutique & Spa,011,Suite,1925.00,4,true
+Seville Boutique & Spa,012,Family,1972.00,4,true
+Seville Boutique & Spa,013,Executive,2019.00,2,true
+Seville Boutique & Spa,014,Studio,2066.00,3,true
+Seville Boutique & Spa,015,Panorama Suite,2113.00,5,true
+Valencia Riverside Suites,008,Standard,1806.00,1,true
+Valencia Riverside Suites,009,Comfort,1853.00,2,true
+Valencia Riverside Suites,010,Deluxe,1900.00,3,true
+Valencia Riverside Suites,011,Suite,1947.00,4,true
+Valencia Riverside Suites,012,Family,1994.00,4,true
+Valencia Riverside Suites,013,Executive,2041.00,2,true
+Valencia Riverside Suites,014,Studio,2088.00,3,true
+Valencia Riverside Suites,015,Panorama Suite,2135.00,5,true
+Malaga Royal Palace,008,Standard,1828.00,1,true
+Malaga Royal Palace,009,Comfort,1875.00,2,true
+Malaga Royal Palace,010,Deluxe,1922.00,3,true
+Malaga Royal Palace,011,Suite,1969.00,4,true
+Malaga Royal Palace,012,Family,2016.00,4,true
+Malaga Royal Palace,013,Executive,2063.00,2,true
+Malaga Royal Palace,014,Studio,2110.00,3,true
+Malaga Royal Palace,015,Panorama Suite,2157.00,5,true
+Lisbon Grand Hotel,008,Standard,1758.00,1,true
+Lisbon Grand Hotel,009,Comfort,1805.00,2,true
+Lisbon Grand Hotel,010,Deluxe,1852.00,3,true
+Lisbon Grand Hotel,011,Suite,1899.00,4,true
+Lisbon Grand Hotel,012,Family,1946.00,4,true
+Lisbon Grand Hotel,013,Executive,1993.00,2,true
+Lisbon Grand Hotel,014,Studio,2040.00,3,true
+Lisbon Grand Hotel,015,Panorama Suite,2087.00,5,true
+Porto Central Residence,008,Standard,1780.00,1,true
+Porto Central Residence,009,Comfort,1827.00,2,true
+Porto Central Residence,010,Deluxe,1874.00,3,true
+Porto Central Residence,011,Suite,1921.00,4,true
+Porto Central Residence,012,Family,1968.00,4,true
+Porto Central Residence,013,Executive,2015.00,2,true
+Porto Central Residence,014,Studio,2062.00,3,true
+Porto Central Residence,015,Panorama Suite,2109.00,5,true
+Faro Boutique & Spa,008,Standard,1802.00,1,true
+Faro Boutique & Spa,009,Comfort,1849.00,2,true
+Faro Boutique & Spa,010,Deluxe,1896.00,3,true
+Faro Boutique & Spa,011,Suite,1943.00,4,true
+Faro Boutique & Spa,012,Family,1990.00,4,true
+Faro Boutique & Spa,013,Executive,2037.00,2,true
+Faro Boutique & Spa,014,Studio,2084.00,3,true
+Faro Boutique & Spa,015,Panorama Suite,2131.00,5,true
+Braga Riverside Suites,008,Standard,1824.00,1,true
+Braga Riverside Suites,009,Comfort,1871.00,2,true
+Braga Riverside Suites,010,Deluxe,1918.00,3,true
+Braga Riverside Suites,011,Suite,1965.00,4,true
+Braga Riverside Suites,012,Family,2012.00,4,true
+Braga Riverside Suites,013,Executive,2059.00,2,true
+Braga Riverside Suites,014,Studio,2106.00,3,true
+Braga Riverside Suites,015,Panorama Suite,2153.00,5,true
+Coimbra Royal Palace,008,Standard,1846.00,1,true
+Coimbra Royal Palace,009,Comfort,1893.00,2,true
+Coimbra Royal Palace,010,Deluxe,1940.00,3,true
+Coimbra Royal Palace,011,Suite,1987.00,4,true
+Coimbra Royal Palace,012,Family,2034.00,4,true
+Coimbra Royal Palace,013,Executive,2081.00,2,true
+Coimbra Royal Palace,014,Studio,2128.00,3,true
+Coimbra Royal Palace,015,Panorama Suite,2175.00,5,true
+London Grand Hotel,008,Standard,1776.00,1,true
+London Grand Hotel,009,Comfort,1823.00,2,true
+London Grand Hotel,010,Deluxe,1870.00,3,true
+London Grand Hotel,011,Suite,1917.00,4,true
+London Grand Hotel,012,Family,1964.00,4,true
+London Grand Hotel,013,Executive,2011.00,2,true
+London Grand Hotel,014,Studio,2058.00,3,true
+London Grand Hotel,015,Panorama Suite,2105.00,5,true
+Manchester Central Residence,008,Standard,1798.00,1,true
+Manchester Central Residence,009,Comfort,1845.00,2,true
+Manchester Central Residence,010,Deluxe,1892.00,3,true
+Manchester Central Residence,011,Suite,1939.00,4,true
+Manchester Central Residence,012,Family,1986.00,4,true
+Manchester Central Residence,013,Executive,2033.00,2,true
+Manchester Central Residence,014,Studio,2080.00,3,true
+Manchester Central Residence,015,Panorama Suite,2127.00,5,true
+Edinburgh Boutique & Spa,008,Standard,1820.00,1,true
+Edinburgh Boutique & Spa,009,Comfort,1867.00,2,true
+Edinburgh Boutique & Spa,010,Deluxe,1914.00,3,true
+Edinburgh Boutique & Spa,011,Suite,1961.00,4,true
+Edinburgh Boutique & Spa,012,Family,2008.00,4,true
+Edinburgh Boutique & Spa,013,Executive,2055.00,2,true
+Edinburgh Boutique & Spa,014,Studio,2102.00,3,true
+Edinburgh Boutique & Spa,015,Panorama Suite,2149.00,5,true
+Liverpool Riverside Suites,008,Standard,1842.00,1,true
+Liverpool Riverside Suites,009,Comfort,1889.00,2,true
+Liverpool Riverside Suites,010,Deluxe,1936.00,3,true
+Liverpool Riverside Suites,011,Suite,1983.00,4,true
+Liverpool Riverside Suites,012,Family,2030.00,4,true
+Liverpool Riverside Suites,013,Executive,2077.00,2,true
+Liverpool Riverside Suites,014,Studio,2124.00,3,true
+Liverpool Riverside Suites,015,Panorama Suite,2171.00,5,true
+Bristol Royal Palace,008,Standard,1864.00,1,true
+Bristol Royal Palace,009,Comfort,1911.00,2,true
+Bristol Royal Palace,010,Deluxe,1958.00,3,true
+Bristol Royal Palace,011,Suite,2005.00,4,true
+Bristol Royal Palace,012,Family,2052.00,4,true
+Bristol Royal Palace,013,Executive,2099.00,2,true
+Bristol Royal Palace,014,Studio,2146.00,3,true
+Bristol Royal Palace,015,Panorama Suite,2193.00,5,true
+Amsterdam Grand Hotel,008,Standard,1794.00,1,true
+Amsterdam Grand Hotel,009,Comfort,1841.00,2,true
+Amsterdam Grand Hotel,010,Deluxe,1888.00,3,true
+Amsterdam Grand Hotel,011,Suite,1935.00,4,true
+Amsterdam Grand Hotel,012,Family,1982.00,4,true
+Amsterdam Grand Hotel,013,Executive,2029.00,2,true
+Amsterdam Grand Hotel,014,Studio,2076.00,3,true
+Amsterdam Grand Hotel,015,Panorama Suite,2123.00,5,true
+Rotterdam Central Residence,008,Standard,1816.00,1,true
+Rotterdam Central Residence,009,Comfort,1863.00,2,true
+Rotterdam Central Residence,010,Deluxe,1910.00,3,true
+Rotterdam Central Residence,011,Suite,1957.00,4,true
+Rotterdam Central Residence,012,Family,2004.00,4,true
+Rotterdam Central Residence,013,Executive,2051.00,2,true
+Rotterdam Central Residence,014,Studio,2098.00,3,true
+Rotterdam Central Residence,015,Panorama Suite,2145.00,5,true
+The Hague Boutique & Spa,008,Standard,1838.00,1,true
+The Hague Boutique & Spa,009,Comfort,1885.00,2,true
+The Hague Boutique & Spa,010,Deluxe,1932.00,3,true
+The Hague Boutique & Spa,011,Suite,1979.00,4,true
+The Hague Boutique & Spa,012,Family,2026.00,4,true
+The Hague Boutique & Spa,013,Executive,2073.00,2,true
+The Hague Boutique & Spa,014,Studio,2120.00,3,true
+The Hague Boutique & Spa,015,Panorama Suite,2167.00,5,true
+Utrecht Riverside Suites,008,Standard,1860.00,1,true
+Utrecht Riverside Suites,009,Comfort,1907.00,2,true
+Utrecht Riverside Suites,010,Deluxe,1954.00,3,true
+Utrecht Riverside Suites,011,Suite,2001.00,4,true
+Utrecht Riverside Suites,012,Family,2048.00,4,true
+Utrecht Riverside Suites,013,Executive,2095.00,2,true
+Utrecht Riverside Suites,014,Studio,2142.00,3,true
+Utrecht Riverside Suites,015,Panorama Suite,2189.00,5,true
+Eindhoven Royal Palace,008,Standard,1882.00,1,true
+Eindhoven Royal Palace,009,Comfort,1929.00,2,true
+Eindhoven Royal Palace,010,Deluxe,1976.00,3,true
+Eindhoven Royal Palace,011,Suite,2023.00,4,true
+Eindhoven Royal Palace,012,Family,2070.00,4,true
+Eindhoven Royal Palace,013,Executive,2117.00,2,true
+Eindhoven Royal Palace,014,Studio,2164.00,3,true
+Eindhoven Royal Palace,015,Panorama Suite,2211.00,5,true
+Brussels Grand Hotel,008,Standard,1812.00,1,true
+Brussels Grand Hotel,009,Comfort,1859.00,2,true
+Brussels Grand Hotel,010,Deluxe,1906.00,3,true
+Brussels Grand Hotel,011,Suite,1953.00,4,true
+Brussels Grand Hotel,012,Family,2000.00,4,true
+Brussels Grand Hotel,013,Executive,2047.00,2,true
+Brussels Grand Hotel,014,Studio,2094.00,3,true
+Brussels Grand Hotel,015,Panorama Suite,2141.00,5,true
+Antwerp Central Residence,008,Standard,1834.00,1,true
+Antwerp Central Residence,009,Comfort,1881.00,2,true
+Antwerp Central Residence,010,Deluxe,1928.00,3,true
+Antwerp Central Residence,011,Suite,1975.00,4,true
+Antwerp Central Residence,012,Family,2022.00,4,true
+Antwerp Central Residence,013,Executive,2069.00,2,true
+Antwerp Central Residence,014,Studio,2116.00,3,true
+Antwerp Central Residence,015,Panorama Suite,2163.00,5,true
+Bruges Boutique & Spa,008,Standard,1856.00,1,true
+Bruges Boutique & Spa,009,Comfort,1903.00,2,true
+Bruges Boutique & Spa,010,Deluxe,1950.00,3,true
+Bruges Boutique & Spa,011,Suite,1997.00,4,true
+Bruges Boutique & Spa,012,Family,2044.00,4,true
+Bruges Boutique & Spa,013,Executive,2091.00,2,true
+Bruges Boutique & Spa,014,Studio,2138.00,3,true
+Bruges Boutique & Spa,015,Panorama Suite,2185.00,5,true
+Ghent Riverside Suites,008,Standard,1878.00,1,true
+Ghent Riverside Suites,009,Comfort,1925.00,2,true
+Ghent Riverside Suites,010,Deluxe,1972.00,3,true
+Ghent Riverside Suites,011,Suite,2019.00,4,true
+Ghent Riverside Suites,012,Family,2066.00,4,true
+Ghent Riverside Suites,013,Executive,2113.00,2,true
+Ghent Riverside Suites,014,Studio,2160.00,3,true
+Ghent Riverside Suites,015,Panorama Suite,2207.00,5,true
+Liege Royal Palace,008,Standard,1900.00,1,true
+Liege Royal Palace,009,Comfort,1947.00,2,true
+Liege Royal Palace,010,Deluxe,1994.00,3,true
+Liege Royal Palace,011,Suite,2041.00,4,true
+Liege Royal Palace,012,Family,2088.00,4,true
+Liege Royal Palace,013,Executive,2135.00,2,true
+Liege Royal Palace,014,Studio,2182.00,3,true
+Liege Royal Palace,015,Panorama Suite,2229.00,5,true
+Vienna Grand Hotel,008,Standard,1830.00,1,true
+Vienna Grand Hotel,009,Comfort,1877.00,2,true
+Vienna Grand Hotel,010,Deluxe,1924.00,3,true
+Vienna Grand Hotel,011,Suite,1971.00,4,true
+Vienna Grand Hotel,012,Family,2018.00,4,true
+Vienna Grand Hotel,013,Executive,2065.00,2,true
+Vienna Grand Hotel,014,Studio,2112.00,3,true
+Vienna Grand Hotel,015,Panorama Suite,2159.00,5,true
+Salzburg Central Residence,008,Standard,1852.00,1,true
+Salzburg Central Residence,009,Comfort,1899.00,2,true
+Salzburg Central Residence,010,Deluxe,1946.00,3,true
+Salzburg Central Residence,011,Suite,1993.00,4,true
+Salzburg Central Residence,012,Family,2040.00,4,true
+Salzburg Central Residence,013,Executive,2087.00,2,true
+Salzburg Central Residence,014,Studio,2134.00,3,true
+Salzburg Central Residence,015,Panorama Suite,2181.00,5,true
+Innsbruck Boutique & Spa,008,Standard,1874.00,1,true
+Innsbruck Boutique & Spa,009,Comfort,1921.00,2,true
+Innsbruck Boutique & Spa,010,Deluxe,1968.00,3,true
+Innsbruck Boutique & Spa,011,Suite,2015.00,4,true
+Innsbruck Boutique & Spa,012,Family,2062.00,4,true
+Innsbruck Boutique & Spa,013,Executive,2109.00,2,true
+Innsbruck Boutique & Spa,014,Studio,2156.00,3,true
+Innsbruck Boutique & Spa,015,Panorama Suite,2203.00,5,true
+Graz Riverside Suites,008,Standard,1896.00,1,true
+Graz Riverside Suites,009,Comfort,1943.00,2,true
+Graz Riverside Suites,010,Deluxe,1990.00,3,true
+Graz Riverside Suites,011,Suite,2037.00,4,true
+Graz Riverside Suites,012,Family,2084.00,4,true
+Graz Riverside Suites,013,Executive,2131.00,2,true
+Graz Riverside Suites,014,Studio,2178.00,3,true
+Graz Riverside Suites,015,Panorama Suite,2225.00,5,true
+Linz Royal Palace,008,Standard,1918.00,1,true
+Linz Royal Palace,009,Comfort,1965.00,2,true
+Linz Royal Palace,010,Deluxe,2012.00,3,true
+Linz Royal Palace,011,Suite,2059.00,4,true
+Linz Royal Palace,012,Family,2106.00,4,true
+Linz Royal Palace,013,Executive,2153.00,2,true
+Linz Royal Palace,014,Studio,2200.00,3,true
+Linz Royal Palace,015,Panorama Suite,2247.00,5,true
+Zurich Grand Hotel,008,Standard,1848.00,1,true
+Zurich Grand Hotel,009,Comfort,1895.00,2,true
+Zurich Grand Hotel,010,Deluxe,1942.00,3,true
+Zurich Grand Hotel,011,Suite,1989.00,4,true
+Zurich Grand Hotel,012,Family,2036.00,4,true
+Zurich Grand Hotel,013,Executive,2083.00,2,true
+Zurich Grand Hotel,014,Studio,2130.00,3,true
+Zurich Grand Hotel,015,Panorama Suite,2177.00,5,true
+Geneva Central Residence,008,Standard,1870.00,1,true
+Geneva Central Residence,009,Comfort,1917.00,2,true
+Geneva Central Residence,010,Deluxe,1964.00,3,true
+Geneva Central Residence,011,Suite,2011.00,4,true
+Geneva Central Residence,012,Family,2058.00,4,true
+Geneva Central Residence,013,Executive,2105.00,2,true
+Geneva Central Residence,014,Studio,2152.00,3,true
+Geneva Central Residence,015,Panorama Suite,2199.00,5,true
+Bern Boutique & Spa,008,Standard,1892.00,1,true
+Bern Boutique & Spa,009,Comfort,1939.00,2,true
+Bern Boutique & Spa,010,Deluxe,1986.00,3,true
+Bern Boutique & Spa,011,Suite,2033.00,4,true
+Bern Boutique & Spa,012,Family,2080.00,4,true
+Bern Boutique & Spa,013,Executive,2127.00,2,true
+Bern Boutique & Spa,014,Studio,2174.00,3,true
+Bern Boutique & Spa,015,Panorama Suite,2221.00,5,true
+Lausanne Riverside Suites,008,Standard,1914.00,1,true
+Lausanne Riverside Suites,009,Comfort,1961.00,2,true
+Lausanne Riverside Suites,010,Deluxe,2008.00,3,true
+Lausanne Riverside Suites,011,Suite,2055.00,4,true
+Lausanne Riverside Suites,012,Family,2102.00,4,true
+Lausanne Riverside Suites,013,Executive,2149.00,2,true
+Lausanne Riverside Suites,014,Studio,2196.00,3,true
+Lausanne Riverside Suites,015,Panorama Suite,2243.00,5,true
+Lucerne Royal Palace,008,Standard,1936.00,1,true
+Lucerne Royal Palace,009,Comfort,1983.00,2,true
+Lucerne Royal Palace,010,Deluxe,2030.00,3,true
+Lucerne Royal Palace,011,Suite,2077.00,4,true
+Lucerne Royal Palace,012,Family,2124.00,4,true
+Lucerne Royal Palace,013,Executive,2171.00,2,true
+Lucerne Royal Palace,014,Studio,2218.00,3,true
+Lucerne Royal Palace,015,Panorama Suite,2265.00,5,true
+Prague Grand Hotel,008,Standard,1866.00,1,true
+Prague Grand Hotel,009,Comfort,1913.00,2,true
+Prague Grand Hotel,010,Deluxe,1960.00,3,true
+Prague Grand Hotel,011,Suite,2007.00,4,true
+Prague Grand Hotel,012,Family,2054.00,4,true
+Prague Grand Hotel,013,Executive,2101.00,2,true
+Prague Grand Hotel,014,Studio,2148.00,3,true
+Prague Grand Hotel,015,Panorama Suite,2195.00,5,true
+Brno Central Residence,008,Standard,1888.00,1,true
+Brno Central Residence,009,Comfort,1935.00,2,true
+Brno Central Residence,010,Deluxe,1982.00,3,true
+Brno Central Residence,011,Suite,2029.00,4,true
+Brno Central Residence,012,Family,2076.00,4,true
+Brno Central Residence,013,Executive,2123.00,2,true
+Brno Central Residence,014,Studio,2170.00,3,true
+Brno Central Residence,015,Panorama Suite,2217.00,5,true
+Ostrava Boutique & Spa,008,Standard,1910.00,1,true
+Ostrava Boutique & Spa,009,Comfort,1957.00,2,true
+Ostrava Boutique & Spa,010,Deluxe,2004.00,3,true
+Ostrava Boutique & Spa,011,Suite,2051.00,4,true
+Ostrava Boutique & Spa,012,Family,2098.00,4,true
+Ostrava Boutique & Spa,013,Executive,2145.00,2,true
+Ostrava Boutique & Spa,014,Studio,2192.00,3,true
+Ostrava Boutique & Spa,015,Panorama Suite,2239.00,5,true
+Pilsen Riverside Suites,008,Standard,1932.00,1,true
+Pilsen Riverside Suites,009,Comfort,1979.00,2,true
+Pilsen Riverside Suites,010,Deluxe,2026.00,3,true
+Pilsen Riverside Suites,011,Suite,2073.00,4,true
+Pilsen Riverside Suites,012,Family,2120.00,4,true
+Pilsen Riverside Suites,013,Executive,2167.00,2,true
+Pilsen Riverside Suites,014,Studio,2214.00,3,true
+Pilsen Riverside Suites,015,Panorama Suite,2261.00,5,true
+Olomouc Royal Palace,008,Standard,1954.00,1,true
+Olomouc Royal Palace,009,Comfort,2001.00,2,true
+Olomouc Royal Palace,010,Deluxe,2048.00,3,true
+Olomouc Royal Palace,011,Suite,2095.00,4,true
+Olomouc Royal Palace,012,Family,2142.00,4,true
+Olomouc Royal Palace,013,Executive,2189.00,2,true
+Olomouc Royal Palace,014,Studio,2236.00,3,true
+Olomouc Royal Palace,015,Panorama Suite,2283.00,5,true
+Budapest Grand Hotel,008,Standard,1884.00,1,true
+Budapest Grand Hotel,009,Comfort,1931.00,2,true
+Budapest Grand Hotel,010,Deluxe,1978.00,3,true
+Budapest Grand Hotel,011,Suite,2025.00,4,true
+Budapest Grand Hotel,012,Family,2072.00,4,true
+Budapest Grand Hotel,013,Executive,2119.00,2,true
+Budapest Grand Hotel,014,Studio,2166.00,3,true
+Budapest Grand Hotel,015,Panorama Suite,2213.00,5,true
+Debrecen Central Residence,008,Standard,1906.00,1,true
+Debrecen Central Residence,009,Comfort,1953.00,2,true
+Debrecen Central Residence,010,Deluxe,2000.00,3,true
+Debrecen Central Residence,011,Suite,2047.00,4,true
+Debrecen Central Residence,012,Family,2094.00,4,true
+Debrecen Central Residence,013,Executive,2141.00,2,true
+Debrecen Central Residence,014,Studio,2188.00,3,true
+Debrecen Central Residence,015,Panorama Suite,2235.00,5,true
+Szeged Boutique & Spa,008,Standard,1928.00,1,true
+Szeged Boutique & Spa,009,Comfort,1975.00,2,true
+Szeged Boutique & Spa,010,Deluxe,2022.00,3,true
+Szeged Boutique & Spa,011,Suite,2069.00,4,true
+Szeged Boutique & Spa,012,Family,2116.00,4,true
+Szeged Boutique & Spa,013,Executive,2163.00,2,true
+Szeged Boutique & Spa,014,Studio,2210.00,3,true
+Szeged Boutique & Spa,015,Panorama Suite,2257.00,5,true
+Pecs Riverside Suites,008,Standard,1950.00,1,true
+Pecs Riverside Suites,009,Comfort,1997.00,2,true
+Pecs Riverside Suites,010,Deluxe,2044.00,3,true
+Pecs Riverside Suites,011,Suite,2091.00,4,true
+Pecs Riverside Suites,012,Family,2138.00,4,true
+Pecs Riverside Suites,013,Executive,2185.00,2,true
+Pecs Riverside Suites,014,Studio,2232.00,3,true
+Pecs Riverside Suites,015,Panorama Suite,2279.00,5,true
+Gyor Royal Palace,008,Standard,1972.00,1,true
+Gyor Royal Palace,009,Comfort,2019.00,2,true
+Gyor Royal Palace,010,Deluxe,2066.00,3,true
+Gyor Royal Palace,011,Suite,2113.00,4,true
+Gyor Royal Palace,012,Family,2160.00,4,true
+Gyor Royal Palace,013,Executive,2207.00,2,true
+Gyor Royal Palace,014,Studio,2254.00,3,true
+Gyor Royal Palace,015,Panorama Suite,2301.00,5,true
+Bucharest Grand Hotel,008,Standard,1902.00,1,true
+Bucharest Grand Hotel,009,Comfort,1949.00,2,true
+Bucharest Grand Hotel,010,Deluxe,1996.00,3,true
+Bucharest Grand Hotel,011,Suite,2043.00,4,true
+Bucharest Grand Hotel,012,Family,2090.00,4,true
+Bucharest Grand Hotel,013,Executive,2137.00,2,true
+Bucharest Grand Hotel,014,Studio,2184.00,3,true
+Bucharest Grand Hotel,015,Panorama Suite,2231.00,5,true
+Cluj-Napoca Central Residence,008,Standard,1924.00,1,true
+Cluj-Napoca Central Residence,009,Comfort,1971.00,2,true
+Cluj-Napoca Central Residence,010,Deluxe,2018.00,3,true
+Cluj-Napoca Central Residence,011,Suite,2065.00,4,true
+Cluj-Napoca Central Residence,012,Family,2112.00,4,true
+Cluj-Napoca Central Residence,013,Executive,2159.00,2,true
+Cluj-Napoca Central Residence,014,Studio,2206.00,3,true
+Cluj-Napoca Central Residence,015,Panorama Suite,2253.00,5,true
+Brasov Boutique & Spa,008,Standard,1946.00,1,true
+Brasov Boutique & Spa,009,Comfort,1993.00,2,true
+Brasov Boutique & Spa,010,Deluxe,2040.00,3,true
+Brasov Boutique & Spa,011,Suite,2087.00,4,true
+Brasov Boutique & Spa,012,Family,2134.00,4,true
+Brasov Boutique & Spa,013,Executive,2181.00,2,true
+Brasov Boutique & Spa,014,Studio,2228.00,3,true
+Brasov Boutique & Spa,015,Panorama Suite,2275.00,5,true
+Timisoara Riverside Suites,008,Standard,1968.00,1,true
+Timisoara Riverside Suites,009,Comfort,2015.00,2,true
+Timisoara Riverside Suites,010,Deluxe,2062.00,3,true
+Timisoara Riverside Suites,011,Suite,2109.00,4,true
+Timisoara Riverside Suites,012,Family,2156.00,4,true
+Timisoara Riverside Suites,013,Executive,2203.00,2,true
+Timisoara Riverside Suites,014,Studio,2250.00,3,true
+Timisoara Riverside Suites,015,Panorama Suite,2297.00,5,true
+Constanta Royal Palace,008,Standard,1990.00,1,true
+Constanta Royal Palace,009,Comfort,2037.00,2,true
+Constanta Royal Palace,010,Deluxe,2084.00,3,true
+Constanta Royal Palace,011,Suite,2131.00,4,true
+Constanta Royal Palace,012,Family,2178.00,4,true
+Constanta Royal Palace,013,Executive,2225.00,2,true
+Constanta Royal Palace,014,Studio,2272.00,3,true
+Constanta Royal Palace,015,Panorama Suite,2319.00,5,true
+Athens Grand Hotel,008,Standard,1920.00,1,true
+Athens Grand Hotel,009,Comfort,1967.00,2,true
+Athens Grand Hotel,010,Deluxe,2014.00,3,true
+Athens Grand Hotel,011,Suite,2061.00,4,true
+Athens Grand Hotel,012,Family,2108.00,4,true
+Athens Grand Hotel,013,Executive,2155.00,2,true
+Athens Grand Hotel,014,Studio,2202.00,3,true
+Athens Grand Hotel,015,Panorama Suite,2249.00,5,true
+Thessaloniki Central Residence,008,Standard,1942.00,1,true
+Thessaloniki Central Residence,009,Comfort,1989.00,2,true
+Thessaloniki Central Residence,010,Deluxe,2036.00,3,true
+Thessaloniki Central Residence,011,Suite,2083.00,4,true
+Thessaloniki Central Residence,012,Family,2130.00,4,true
+Thessaloniki Central Residence,013,Executive,2177.00,2,true
+Thessaloniki Central Residence,014,Studio,2224.00,3,true
+Thessaloniki Central Residence,015,Panorama Suite,2271.00,5,true
+Heraklion Boutique & Spa,008,Standard,1964.00,1,true
+Heraklion Boutique & Spa,009,Comfort,2011.00,2,true
+Heraklion Boutique & Spa,010,Deluxe,2058.00,3,true
+Heraklion Boutique & Spa,011,Suite,2105.00,4,true
+Heraklion Boutique & Spa,012,Family,2152.00,4,true
+Heraklion Boutique & Spa,013,Executive,2199.00,2,true
+Heraklion Boutique & Spa,014,Studio,2246.00,3,true
+Heraklion Boutique & Spa,015,Panorama Suite,2293.00,5,true
+Patras Riverside Suites,008,Standard,1986.00,1,true
+Patras Riverside Suites,009,Comfort,2033.00,2,true
+Patras Riverside Suites,010,Deluxe,2080.00,3,true
+Patras Riverside Suites,011,Suite,2127.00,4,true
+Patras Riverside Suites,012,Family,2174.00,4,true
+Patras Riverside Suites,013,Executive,2221.00,2,true
+Patras Riverside Suites,014,Studio,2268.00,3,true
+Patras Riverside Suites,015,Panorama Suite,2315.00,5,true
+Rhodes Royal Palace,008,Standard,2008.00,1,true
+Rhodes Royal Palace,009,Comfort,2055.00,2,true
+Rhodes Royal Palace,010,Deluxe,2102.00,3,true
+Rhodes Royal Palace,011,Suite,2149.00,4,true
+Rhodes Royal Palace,012,Family,2196.00,4,true
+Rhodes Royal Palace,013,Executive,2243.00,2,true
+Rhodes Royal Palace,014,Studio,2290.00,3,true
+Rhodes Royal Palace,015,Panorama Suite,2337.00,5,true
+Zagreb Grand Hotel,008,Standard,1938.00,1,true
+Zagreb Grand Hotel,009,Comfort,1985.00,2,true
+Zagreb Grand Hotel,010,Deluxe,2032.00,3,true
+Zagreb Grand Hotel,011,Suite,2079.00,4,true
+Zagreb Grand Hotel,012,Family,2126.00,4,true
+Zagreb Grand Hotel,013,Executive,2173.00,2,true
+Zagreb Grand Hotel,014,Studio,2220.00,3,true
+Zagreb Grand Hotel,015,Panorama Suite,2267.00,5,true
+Split Central Residence,008,Standard,1960.00,1,true
+Split Central Residence,009,Comfort,2007.00,2,true
+Split Central Residence,010,Deluxe,2054.00,3,true
+Split Central Residence,011,Suite,2101.00,4,true
+Split Central Residence,012,Family,2148.00,4,true
+Split Central Residence,013,Executive,2195.00,2,true
+Split Central Residence,014,Studio,2242.00,3,true
+Split Central Residence,015,Panorama Suite,2289.00,5,true
+Dubrovnik Boutique & Spa,008,Standard,1982.00,1,true
+Dubrovnik Boutique & Spa,009,Comfort,2029.00,2,true
+Dubrovnik Boutique & Spa,010,Deluxe,2076.00,3,true
+Dubrovnik Boutique & Spa,011,Suite,2123.00,4,true
+Dubrovnik Boutique & Spa,012,Family,2170.00,4,true
+Dubrovnik Boutique & Spa,013,Executive,2217.00,2,true
+Dubrovnik Boutique & Spa,014,Studio,2264.00,3,true
+Dubrovnik Boutique & Spa,015,Panorama Suite,2311.00,5,true
+Rijeka Riverside Suites,008,Standard,2004.00,1,true
+Rijeka Riverside Suites,009,Comfort,2051.00,2,true
+Rijeka Riverside Suites,010,Deluxe,2098.00,3,true
+Rijeka Riverside Suites,011,Suite,2145.00,4,true
+Rijeka Riverside Suites,012,Family,2192.00,4,true
+Rijeka Riverside Suites,013,Executive,2239.00,2,true
+Rijeka Riverside Suites,014,Studio,2286.00,3,true
+Rijeka Riverside Suites,015,Panorama Suite,2333.00,5,true
+Zadar Royal Palace,008,Standard,2026.00,1,true
+Zadar Royal Palace,009,Comfort,2073.00,2,true
+Zadar Royal Palace,010,Deluxe,2120.00,3,true
+Zadar Royal Palace,011,Suite,2167.00,4,true
+Zadar Royal Palace,012,Family,2214.00,4,true
+Zadar Royal Palace,013,Executive,2261.00,2,true
+Zadar Royal Palace,014,Studio,2308.00,3,true
+Zadar Royal Palace,015,Panorama Suite,2355.00,5,true
+Stockholm Grand Hotel,008,Standard,1956.00,1,true
+Stockholm Grand Hotel,009,Comfort,2003.00,2,true
+Stockholm Grand Hotel,010,Deluxe,2050.00,3,true
+Stockholm Grand Hotel,011,Suite,2097.00,4,true
+Stockholm Grand Hotel,012,Family,2144.00,4,true
+Stockholm Grand Hotel,013,Executive,2191.00,2,true
+Stockholm Grand Hotel,014,Studio,2238.00,3,true
+Stockholm Grand Hotel,015,Panorama Suite,2285.00,5,true
+Gothenburg Central Residence,008,Standard,1978.00,1,true
+Gothenburg Central Residence,009,Comfort,2025.00,2,true
+Gothenburg Central Residence,010,Deluxe,2072.00,3,true
+Gothenburg Central Residence,011,Suite,2119.00,4,true
+Gothenburg Central Residence,012,Family,2166.00,4,true
+Gothenburg Central Residence,013,Executive,2213.00,2,true
+Gothenburg Central Residence,014,Studio,2260.00,3,true
+Gothenburg Central Residence,015,Panorama Suite,2307.00,5,true
+Malmo Boutique & Spa,008,Standard,2000.00,1,true
+Malmo Boutique & Spa,009,Comfort,2047.00,2,true
+Malmo Boutique & Spa,010,Deluxe,2094.00,3,true
+Malmo Boutique & Spa,011,Suite,2141.00,4,true
+Malmo Boutique & Spa,012,Family,2188.00,4,true
+Malmo Boutique & Spa,013,Executive,2235.00,2,true
+Malmo Boutique & Spa,014,Studio,2282.00,3,true
+Malmo Boutique & Spa,015,Panorama Suite,2329.00,5,true
+Uppsala Riverside Suites,008,Standard,2022.00,1,true
+Uppsala Riverside Suites,009,Comfort,2069.00,2,true
+Uppsala Riverside Suites,010,Deluxe,2116.00,3,true
+Uppsala Riverside Suites,011,Suite,2163.00,4,true
+Uppsala Riverside Suites,012,Family,2210.00,4,true
+Uppsala Riverside Suites,013,Executive,2257.00,2,true
+Uppsala Riverside Suites,014,Studio,2304.00,3,true
+Uppsala Riverside Suites,015,Panorama Suite,2351.00,5,true
+Lund Royal Palace,008,Standard,2044.00,1,true
+Lund Royal Palace,009,Comfort,2091.00,2,true
+Lund Royal Palace,010,Deluxe,2138.00,3,true
+Lund Royal Palace,011,Suite,2185.00,4,true
+Lund Royal Palace,012,Family,2232.00,4,true
+Lund Royal Palace,013,Executive,2279.00,2,true
+Lund Royal Palace,014,Studio,2326.00,3,true
+Lund Royal Palace,015,Panorama Suite,2373.00,5,true
+Oslo Grand Hotel,008,Standard,1974.00,1,true
+Oslo Grand Hotel,009,Comfort,2021.00,2,true
+Oslo Grand Hotel,010,Deluxe,2068.00,3,true
+Oslo Grand Hotel,011,Suite,2115.00,4,true
+Oslo Grand Hotel,012,Family,2162.00,4,true
+Oslo Grand Hotel,013,Executive,2209.00,2,true
+Oslo Grand Hotel,014,Studio,2256.00,3,true
+Oslo Grand Hotel,015,Panorama Suite,2303.00,5,true
+Bergen Central Residence,008,Standard,1996.00,1,true
+Bergen Central Residence,009,Comfort,2043.00,2,true
+Bergen Central Residence,010,Deluxe,2090.00,3,true
+Bergen Central Residence,011,Suite,2137.00,4,true
+Bergen Central Residence,012,Family,2184.00,4,true
+Bergen Central Residence,013,Executive,2231.00,2,true
+Bergen Central Residence,014,Studio,2278.00,3,true
+Bergen Central Residence,015,Panorama Suite,2325.00,5,true
+Trondheim Boutique & Spa,008,Standard,2018.00,1,true
+Trondheim Boutique & Spa,009,Comfort,2065.00,2,true
+Trondheim Boutique & Spa,010,Deluxe,2112.00,3,true
+Trondheim Boutique & Spa,011,Suite,2159.00,4,true
+Trondheim Boutique & Spa,012,Family,2206.00,4,true
+Trondheim Boutique & Spa,013,Executive,2253.00,2,true
+Trondheim Boutique & Spa,014,Studio,2300.00,3,true
+Trondheim Boutique & Spa,015,Panorama Suite,2347.00,5,true
+Stavanger Riverside Suites,008,Standard,2040.00,1,true
+Stavanger Riverside Suites,009,Comfort,2087.00,2,true
+Stavanger Riverside Suites,010,Deluxe,2134.00,3,true
+Stavanger Riverside Suites,011,Suite,2181.00,4,true
+Stavanger Riverside Suites,012,Family,2228.00,4,true
+Stavanger Riverside Suites,013,Executive,2275.00,2,true
+Stavanger Riverside Suites,014,Studio,2322.00,3,true
+Stavanger Riverside Suites,015,Panorama Suite,2369.00,5,true
+Tromso Royal Palace,008,Standard,2062.00,1,true
+Tromso Royal Palace,009,Comfort,2109.00,2,true
+Tromso Royal Palace,010,Deluxe,2156.00,3,true
+Tromso Royal Palace,011,Suite,2203.00,4,true
+Tromso Royal Palace,012,Family,2250.00,4,true
+Tromso Royal Palace,013,Executive,2297.00,2,true
+Tromso Royal Palace,014,Studio,2344.00,3,true
+Tromso Royal Palace,015,Panorama Suite,2391.00,5,true
+Copenhagen Grand Hotel,008,Standard,1992.00,1,true
+Copenhagen Grand Hotel,009,Comfort,2039.00,2,true
+Copenhagen Grand Hotel,010,Deluxe,2086.00,3,true
+Copenhagen Grand Hotel,011,Suite,2133.00,4,true
+Copenhagen Grand Hotel,012,Family,2180.00,4,true
+Copenhagen Grand Hotel,013,Executive,2227.00,2,true
+Copenhagen Grand Hotel,014,Studio,2274.00,3,true
+Copenhagen Grand Hotel,015,Panorama Suite,2321.00,5,true
+Aarhus Central Residence,008,Standard,2014.00,1,true
+Aarhus Central Residence,009,Comfort,2061.00,2,true
+Aarhus Central Residence,010,Deluxe,2108.00,3,true
+Aarhus Central Residence,011,Suite,2155.00,4,true
+Aarhus Central Residence,012,Family,2202.00,4,true
+Aarhus Central Residence,013,Executive,2249.00,2,true
+Aarhus Central Residence,014,Studio,2296.00,3,true
+Aarhus Central Residence,015,Panorama Suite,2343.00,5,true
+Odense Boutique & Spa,008,Standard,2036.00,1,true
+Odense Boutique & Spa,009,Comfort,2083.00,2,true
+Odense Boutique & Spa,010,Deluxe,2130.00,3,true
+Odense Boutique & Spa,011,Suite,2177.00,4,true
+Odense Boutique & Spa,012,Family,2224.00,4,true
+Odense Boutique & Spa,013,Executive,2271.00,2,true
+Odense Boutique & Spa,014,Studio,2318.00,3,true
+Odense Boutique & Spa,015,Panorama Suite,2365.00,5,true
+Aalborg Riverside Suites,008,Standard,2058.00,1,true
+Aalborg Riverside Suites,009,Comfort,2105.00,2,true
+Aalborg Riverside Suites,010,Deluxe,2152.00,3,true
+Aalborg Riverside Suites,011,Suite,2199.00,4,true
+Aalborg Riverside Suites,012,Family,2246.00,4,true
+Aalborg Riverside Suites,013,Executive,2293.00,2,true
+Aalborg Riverside Suites,014,Studio,2340.00,3,true
+Aalborg Riverside Suites,015,Panorama Suite,2387.00,5,true
+Roskilde Royal Palace,008,Standard,2080.00,1,true
+Roskilde Royal Palace,009,Comfort,2127.00,2,true
+Roskilde Royal Palace,010,Deluxe,2174.00,3,true
+Roskilde Royal Palace,011,Suite,2221.00,4,true
+Roskilde Royal Palace,012,Family,2268.00,4,true
+Roskilde Royal Palace,013,Executive,2315.00,2,true
+Roskilde Royal Palace,014,Studio,2362.00,3,true
+Roskilde Royal Palace,015,Panorama Suite,2409.00,5,true
+Dublin Grand Hotel,008,Standard,2010.00,1,true
+Dublin Grand Hotel,009,Comfort,2057.00,2,true
+Dublin Grand Hotel,010,Deluxe,2104.00,3,true
+Dublin Grand Hotel,011,Suite,2151.00,4,true
+Dublin Grand Hotel,012,Family,2198.00,4,true
+Dublin Grand Hotel,013,Executive,2245.00,2,true
+Dublin Grand Hotel,014,Studio,2292.00,3,true
+Dublin Grand Hotel,015,Panorama Suite,2339.00,5,true
+Cork Central Residence,008,Standard,2032.00,1,true
+Cork Central Residence,009,Comfort,2079.00,2,true
+Cork Central Residence,010,Deluxe,2126.00,3,true
+Cork Central Residence,011,Suite,2173.00,4,true
+Cork Central Residence,012,Family,2220.00,4,true
+Cork Central Residence,013,Executive,2267.00,2,true
+Cork Central Residence,014,Studio,2314.00,3,true
+Cork Central Residence,015,Panorama Suite,2361.00,5,true
+Galway Boutique & Spa,008,Standard,2054.00,1,true
+Galway Boutique & Spa,009,Comfort,2101.00,2,true
+Galway Boutique & Spa,010,Deluxe,2148.00,3,true
+Galway Boutique & Spa,011,Suite,2195.00,4,true
+Galway Boutique & Spa,012,Family,2242.00,4,true
+Galway Boutique & Spa,013,Executive,2289.00,2,true
+Galway Boutique & Spa,014,Studio,2336.00,3,true
+Galway Boutique & Spa,015,Panorama Suite,2383.00,5,true
+Limerick Riverside Suites,008,Standard,2076.00,1,true
+Limerick Riverside Suites,009,Comfort,2123.00,2,true
+Limerick Riverside Suites,010,Deluxe,2170.00,3,true
+Limerick Riverside Suites,011,Suite,2217.00,4,true
+Limerick Riverside Suites,012,Family,2264.00,4,true
+Limerick Riverside Suites,013,Executive,2311.00,2,true
+Limerick Riverside Suites,014,Studio,2358.00,3,true
+Limerick Riverside Suites,015,Panorama Suite,2405.00,5,true
+Kilkenny Royal Palace,008,Standard,2098.00,1,true
+Kilkenny Royal Palace,009,Comfort,2145.00,2,true
+Kilkenny Royal Palace,010,Deluxe,2192.00,3,true
+Kilkenny Royal Palace,011,Suite,2239.00,4,true
+Kilkenny Royal Palace,012,Family,2286.00,4,true
+Kilkenny Royal Palace,013,Executive,2333.00,2,true
+Kilkenny Royal Palace,014,Studio,2380.00,3,true
+Kilkenny Royal Palace,015,Panorama Suite,2427.00,5,true
+New York Grand Hotel,008,Standard,2028.00,1,true
+New York Grand Hotel,009,Comfort,2075.00,2,true
+New York Grand Hotel,010,Deluxe,2122.00,3,true
+New York Grand Hotel,011,Suite,2169.00,4,true
+New York Grand Hotel,012,Family,2216.00,4,true
+New York Grand Hotel,013,Executive,2263.00,2,true
+New York Grand Hotel,014,Studio,2310.00,3,true
+New York Grand Hotel,015,Panorama Suite,2357.00,5,true
+Chicago Central Residence,008,Standard,2050.00,1,true
+Chicago Central Residence,009,Comfort,2097.00,2,true
+Chicago Central Residence,010,Deluxe,2144.00,3,true
+Chicago Central Residence,011,Suite,2191.00,4,true
+Chicago Central Residence,012,Family,2238.00,4,true
+Chicago Central Residence,013,Executive,2285.00,2,true
+Chicago Central Residence,014,Studio,2332.00,3,true
+Chicago Central Residence,015,Panorama Suite,2379.00,5,true
+San Francisco Boutique & Spa,008,Standard,2072.00,1,true
+San Francisco Boutique & Spa,009,Comfort,2119.00,2,true
+San Francisco Boutique & Spa,010,Deluxe,2166.00,3,true
+San Francisco Boutique & Spa,011,Suite,2213.00,4,true
+San Francisco Boutique & Spa,012,Family,2260.00,4,true
+San Francisco Boutique & Spa,013,Executive,2307.00,2,true
+San Francisco Boutique & Spa,014,Studio,2354.00,3,true
+San Francisco Boutique & Spa,015,Panorama Suite,2401.00,5,true
+Boston Riverside Suites,008,Standard,2094.00,1,true
+Boston Riverside Suites,009,Comfort,2141.00,2,true
+Boston Riverside Suites,010,Deluxe,2188.00,3,true
+Boston Riverside Suites,011,Suite,2235.00,4,true
+Boston Riverside Suites,012,Family,2282.00,4,true
+Boston Riverside Suites,013,Executive,2329.00,2,true
+Boston Riverside Suites,014,Studio,2376.00,3,true
+Boston Riverside Suites,015,Panorama Suite,2423.00,5,true
+Seattle Royal Palace,008,Standard,2116.00,1,true
+Seattle Royal Palace,009,Comfort,2163.00,2,true
+Seattle Royal Palace,010,Deluxe,2210.00,3,true
+Seattle Royal Palace,011,Suite,2257.00,4,true
+Seattle Royal Palace,012,Family,2304.00,4,true
+Seattle Royal Palace,013,Executive,2351.00,2,true
+Seattle Royal Palace,014,Studio,2398.00,3,true
+Seattle Royal Palace,015,Panorama Suite,2445.00,5,true
+Toronto Grand Hotel,008,Standard,2046.00,1,true
+Toronto Grand Hotel,009,Comfort,2093.00,2,true
+Toronto Grand Hotel,010,Deluxe,2140.00,3,true
+Toronto Grand Hotel,011,Suite,2187.00,4,true
+Toronto Grand Hotel,012,Family,2234.00,4,true
+Toronto Grand Hotel,013,Executive,2281.00,2,true
+Toronto Grand Hotel,014,Studio,2328.00,3,true
+Toronto Grand Hotel,015,Panorama Suite,2375.00,5,true
+Vancouver Central Residence,008,Standard,2068.00,1,true
+Vancouver Central Residence,009,Comfort,2115.00,2,true
+Vancouver Central Residence,010,Deluxe,2162.00,3,true
+Vancouver Central Residence,011,Suite,2209.00,4,true
+Vancouver Central Residence,012,Family,2256.00,4,true
+Vancouver Central Residence,013,Executive,2303.00,2,true
+Vancouver Central Residence,014,Studio,2350.00,3,true
+Vancouver Central Residence,015,Panorama Suite,2397.00,5,true
+Montreal Boutique & Spa,008,Standard,2090.00,1,true
+Montreal Boutique & Spa,009,Comfort,2137.00,2,true
+Montreal Boutique & Spa,010,Deluxe,2184.00,3,true
+Montreal Boutique & Spa,011,Suite,2231.00,4,true
+Montreal Boutique & Spa,012,Family,2278.00,4,true
+Montreal Boutique & Spa,013,Executive,2325.00,2,true
+Montreal Boutique & Spa,014,Studio,2372.00,3,true
+Montreal Boutique & Spa,015,Panorama Suite,2419.00,5,true
+Calgary Riverside Suites,008,Standard,2112.00,1,true
+Calgary Riverside Suites,009,Comfort,2159.00,2,true
+Calgary Riverside Suites,010,Deluxe,2206.00,3,true
+Calgary Riverside Suites,011,Suite,2253.00,4,true
+Calgary Riverside Suites,012,Family,2300.00,4,true
+Calgary Riverside Suites,013,Executive,2347.00,2,true
+Calgary Riverside Suites,014,Studio,2394.00,3,true
+Calgary Riverside Suites,015,Panorama Suite,2441.00,5,true
+Ottawa Royal Palace,008,Standard,2134.00,1,true
+Ottawa Royal Palace,009,Comfort,2181.00,2,true
+Ottawa Royal Palace,010,Deluxe,2228.00,3,true
+Ottawa Royal Palace,011,Suite,2275.00,4,true
+Ottawa Royal Palace,012,Family,2322.00,4,true
+Ottawa Royal Palace,013,Executive,2369.00,2,true
+Ottawa Royal Palace,014,Studio,2416.00,3,true
+Ottawa Royal Palace,015,Panorama Suite,2463.00,5,true
+Tokyo Grand Hotel,008,Standard,2064.00,1,true
+Tokyo Grand Hotel,009,Comfort,2111.00,2,true
+Tokyo Grand Hotel,010,Deluxe,2158.00,3,true
+Tokyo Grand Hotel,011,Suite,2205.00,4,true
+Tokyo Grand Hotel,012,Family,2252.00,4,true
+Tokyo Grand Hotel,013,Executive,2299.00,2,true
+Tokyo Grand Hotel,014,Studio,2346.00,3,true
+Tokyo Grand Hotel,015,Panorama Suite,2393.00,5,true
+Osaka Central Residence,008,Standard,2086.00,1,true
+Osaka Central Residence,009,Comfort,2133.00,2,true
+Osaka Central Residence,010,Deluxe,2180.00,3,true
+Osaka Central Residence,011,Suite,2227.00,4,true
+Osaka Central Residence,012,Family,2274.00,4,true
+Osaka Central Residence,013,Executive,2321.00,2,true
+Osaka Central Residence,014,Studio,2368.00,3,true
+Osaka Central Residence,015,Panorama Suite,2415.00,5,true
+Kyoto Boutique & Spa,008,Standard,2108.00,1,true
+Kyoto Boutique & Spa,009,Comfort,2155.00,2,true
+Kyoto Boutique & Spa,010,Deluxe,2202.00,3,true
+Kyoto Boutique & Spa,011,Suite,2249.00,4,true
+Kyoto Boutique & Spa,012,Family,2296.00,4,true
+Kyoto Boutique & Spa,013,Executive,2343.00,2,true
+Kyoto Boutique & Spa,014,Studio,2390.00,3,true
+Kyoto Boutique & Spa,015,Panorama Suite,2437.00,5,true
+Sapporo Riverside Suites,008,Standard,2130.00,1,true
+Sapporo Riverside Suites,009,Comfort,2177.00,2,true
+Sapporo Riverside Suites,010,Deluxe,2224.00,3,true
+Sapporo Riverside Suites,011,Suite,2271.00,4,true
+Sapporo Riverside Suites,012,Family,2318.00,4,true
+Sapporo Riverside Suites,013,Executive,2365.00,2,true
+Sapporo Riverside Suites,014,Studio,2412.00,3,true
+Sapporo Riverside Suites,015,Panorama Suite,2459.00,5,true
+Yokohama Royal Palace,008,Standard,2152.00,1,true
+Yokohama Royal Palace,009,Comfort,2199.00,2,true
+Yokohama Royal Palace,010,Deluxe,2246.00,3,true
+Yokohama Royal Palace,011,Suite,2293.00,4,true
+Yokohama Royal Palace,012,Family,2340.00,4,true
+Yokohama Royal Palace,013,Executive,2387.00,2,true
+Yokohama Royal Palace,014,Studio,2434.00,3,true
+Yokohama Royal Palace,015,Panorama Suite,2481.00,5,true
+Sydney Grand Hotel,008,Standard,2082.00,1,true
+Sydney Grand Hotel,009,Comfort,2129.00,2,true
+Sydney Grand Hotel,010,Deluxe,2176.00,3,true
+Sydney Grand Hotel,011,Suite,2223.00,4,true
+Sydney Grand Hotel,012,Family,2270.00,4,true
+Sydney Grand Hotel,013,Executive,2317.00,2,true
+Sydney Grand Hotel,014,Studio,2364.00,3,true
+Sydney Grand Hotel,015,Panorama Suite,2411.00,5,true
+Melbourne Central Residence,008,Standard,2104.00,1,true
+Melbourne Central Residence,009,Comfort,2151.00,2,true
+Melbourne Central Residence,010,Deluxe,2198.00,3,true
+Melbourne Central Residence,011,Suite,2245.00,4,true
+Melbourne Central Residence,012,Family,2292.00,4,true
+Melbourne Central Residence,013,Executive,2339.00,2,true
+Melbourne Central Residence,014,Studio,2386.00,3,true
+Melbourne Central Residence,015,Panorama Suite,2433.00,5,true
+Brisbane Boutique & Spa,008,Standard,2126.00,1,true
+Brisbane Boutique & Spa,009,Comfort,2173.00,2,true
+Brisbane Boutique & Spa,010,Deluxe,2220.00,3,true
+Brisbane Boutique & Spa,011,Suite,2267.00,4,true
+Brisbane Boutique & Spa,012,Family,2314.00,4,true
+Brisbane Boutique & Spa,013,Executive,2361.00,2,true
+Brisbane Boutique & Spa,014,Studio,2408.00,3,true
+Brisbane Boutique & Spa,015,Panorama Suite,2455.00,5,true
+Perth Riverside Suites,008,Standard,2148.00,1,true
+Perth Riverside Suites,009,Comfort,2195.00,2,true
+Perth Riverside Suites,010,Deluxe,2242.00,3,true
+Perth Riverside Suites,011,Suite,2289.00,4,true
+Perth Riverside Suites,012,Family,2336.00,4,true
+Perth Riverside Suites,013,Executive,2383.00,2,true
+Perth Riverside Suites,014,Studio,2430.00,3,true
+Perth Riverside Suites,015,Panorama Suite,2477.00,5,true
+Adelaide Royal Palace,008,Standard,2170.00,1,true
+Adelaide Royal Palace,009,Comfort,2217.00,2,true
+Adelaide Royal Palace,010,Deluxe,2264.00,3,true
+Adelaide Royal Palace,011,Suite,2311.00,4,true
+Adelaide Royal Palace,012,Family,2358.00,4,true
+Adelaide Royal Palace,013,Executive,2405.00,2,true
+Adelaide Royal Palace,014,Studio,2452.00,3,true
+Adelaide Royal Palace,015,Panorama Suite,2499.00,5,true

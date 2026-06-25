@@ -1,0 +1,51 @@
+{
+   "checksum": "aef8f1ded217632a34e4b3b4fc2706da",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13421880894302483",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Панель избранного",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13421880894302483",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Другое избранное",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13421880894302483",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Избранное на мобильных устройствах",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13421880894302483",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Рабочие пространства",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCGpO+RSaAQAAEgAqGDFKa0tlQWpCcVAzbWFKMmZ0a0xST0E9PUgDoAYHEo4BCAUSiQEKHHdSQnJaTCs2UEE5YXZLZ2pOUDdKWERMY2Z2cz0SJDJiMzNiMmI1LTg1NTgtNTU3MS04NWFmLTg5ZjI3YzgxZDQyORgAIAAoADDpnOWnoTM4lJ7lp6EzQJSe5aehM0ocbm14NjVzUUR2eEk4VGdFZXYrQStudHRvU240PVoAZQAAAADCPgJgABKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiQ3NTIzODE1Yi1iODU0LTVjNDYtYTBlYS02MWUyZjdhZTYwZDcYACAAKAAwydT7nLAwONfC9q7rL0DXwvau6y9KHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASjgEIAxKJAQocbmpnRHU4OGVDcnZYcDg2cEQ3ZkhHY3FGcDg4PRIkODBhODdjMWQtMDI3ZS01NWNjLWIwOGEtM2EzNjcxMjYwNDk3GAAgACgAMMnU+5ywMDjUw/au6y9A1MP2rusvShx5ek5CMDFjbjU0QTdjUlUwdVQrL1BnbVR0VW89WgBlAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJDliMGFiOWQ4LTUwYzgtNTJiNy05NGViLWE5M2U3ZTI5MGE4NRgAIAAoADDJ1PucsDA49sL2rusvQPbC9q7rL0ocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}

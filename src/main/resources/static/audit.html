@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал аудиту системи</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell single-column-shell">
+    <nav class="top-nav">
+        <a class="nav-link" href="/">Головна</a>
+        <a class="nav-link" href="/login.html">Вхід і реєстрація</a>
+        <a class="nav-link active" href="/audit.html">Журнал аудиту</a>
+    </nav>
+
+    <main class="page-stack">
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Аудит</p>
+                <h1>Журнал дій користувачів і системних подій</h1>
+            </div>
+            <p class="hero-text">
+                Ця сторінка призначена для перегляду аудиторських записів. Клієнт і власник готелю бачать лише
+                власні події, а адміністратор може додатково переглядати повний журнал усіх дій у системі.
+            </p>
+            <div class="identity-card">
+                <p class="status-label">Поточна сесія</p>
+                <p id="auditIdentityTitle" class="status-value">Гість</p>
+                <p id="auditIdentityHint" class="status-hint">Щоб побачити журнал дій, спочатку увійди в систему.</p>
+            </div>
+        </section>
+
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Події</p>
+                <h2>Хронологія записів аудиту</h2>
+            </div>
+            <p class="section-note">Записи відображають тип дії, сутність, пов'язаний ідентифікатор і момент створення події.</p>
+            <div class="toolbar-row">
+                <button id="loadMyAuditButton" class="ghost-button" type="button">Показати мої записи</button>
+                <button id="loadAllAuditButton" class="ghost-button hidden" type="button">Показати всі записи</button>
+            </div>
+            <p id="auditMessage" class="feedback"></p>
+            <div id="auditTimeline" class="timeline"></div>
+        </section>
+    </main>
+</div>
+
+<script src="/audit.js"></script>
+</body>
+</html>

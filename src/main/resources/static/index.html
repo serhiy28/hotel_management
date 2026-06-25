@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інформаційна система управління готелями</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell">
+    <nav class="top-nav">
+        <a class="nav-link active" href="/">Головна</a>
+        <a class="nav-link" href="/login.html">Вхід і реєстрація</a>
+        <a class="nav-link" href="/audit.html">Журнал аудиту</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">Інформаційна система управління готелями</p>
+            <h1>Пошук готелів, вибір номера, бронювання та формування звітів у єдиному робочому середовищі.</h1>
+            <p class="hero-text">
+                Головна сторінка об'єднує основний функціональний сценарій системи: добір готелю на обрані дати,
+                перегляд вільних номерів, створення бронювання, керування власними заявками та формування звітів.
+                Адміністративні та аудиторські функції рознесені окремо по секціях, щоб ролі не змішувалися.
+            </p>
+            <div class="hero-tags">
+                <span>Пошук готелів</span>
+                <span>Вільні номери</span>
+                <span>Бронювання</span>
+                <span>Керування ролями</span>
+                <span>Звіти</span>
+            </div>
+        </div>
+        <div class="hero-status">
+            <div class="status-card">
+                <p class="status-label">Стан сесії</p>
+                <p id="sessionStatus" class="status-value">Гість</p>
+                <p id="sessionHint" class="status-hint">Увійди через окрему сторінку, щоб створювати бронювання, переглядати власні записи або керувати даними системи.</p>
+                <div class="status-actions">
+                    <a id="loginPageButton" class="ghost-link" href="/login.html">Перейти до входу</a>
+                    <a id="auditPageButton" class="ghost-link hidden" href="/audit.html">Відкрити аудит</a>
+                </div>
+                <button id="logoutButton" class="ghost-button hidden" type="button">Вийти</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="workspaceTabs" class="workspace-tabs" aria-label="Розділи системи">
+        <button class="workspace-tab active" type="button" data-workspace-tab="search">Пошук готелів</button>
+        <button class="workspace-tab hidden" type="button" data-workspace-tab="bookings">Мої бронювання</button>
+        <button class="workspace-tab hidden" type="button" data-workspace-tab="profile">Профіль</button>
+        <button class="workspace-tab hidden" type="button" data-workspace-tab="manager">Менеджер готелю</button>
+        <button class="workspace-tab hidden" type="button" data-workspace-tab="admin">Адміністрування</button>
+        <button class="workspace-tab hidden" type="button" data-workspace-tab="reports">Звіти</button>
+    </div>
+
+    <main class="layout-grid">
+        <section id="searchWorkspace" class="panel panel-search">
+            <div class="panel-heading">
+                <p class="section-kicker">Пошук</p>
+                <h2>Добір готелів із вільними номерами</h2>
+            </div>
+            <p class="section-note">Оберіть країну, місто, рейтинг і назву готелю. Після вибору потрібного готелю можна буде окремо відфільтрувати його номери за типом, ціною, місткістю та датами проживання.</p>
+            <form id="searchForm" class="search-form">
+                <label>
+                    <span>Країна</span>
+                    <select id="countrySelect">
+                        <option value="">Будь-яка країна</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Місто</span>
+                    <select id="citySelect">
+                        <option value="">Будь-яке місто</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Рейтинг</span>
+                    <select id="starRatingInput">
+                        <option value="">Будь-який рейтинг</option>
+                        <option value="5">5 зірок</option>
+                        <option value="4">4 зірки</option>
+                        <option value="3">3 зірки</option>
+                        <option value="2">2 зірки</option>
+                        <option value="1">1 зірка</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Назва готелю</span>
+                    <input id="hotelNameSearchInput" type="text" placeholder="Наприклад, Dnister">
+                </label>
+                <button class="accent-button" type="submit">Знайти готелі</button>
+            </form>
+            <p id="searchMessage" class="feedback"></p>
+            <div id="searchResults" class="card-grid"></div>
+            <div id="selectedHotelSection" class="selected-hotel-section hidden">
+                <div class="panel-heading compact-heading">
+                    <p class="section-kicker">Вибір</p>
+                    <h3 id="selectedHotelTitle">Обраний готель</h3>
+                </div>
+                <p id="selectedHotelHint" class="feedback"></p>
+                <form id="selectedHotelFilterForm" class="search-form">
+                    <label>
+                        <span>Тип номера</span>
+                        <input id="roomTypeSearchInput" type="text" placeholder="Наприклад, Standard">
+                    </label>
+                    <label>
+                        <span>Місткість</span>
+                        <input id="capacityInput" type="number" min="1" placeholder="2">
+                    </label>
+                    <label>
+                        <span>Ціна від</span>
+                        <input id="minPriceInput" type="number" min="0" step="0.01" placeholder="1500">
+                    </label>
+                    <label>
+                        <span>Ціна до</span>
+                        <input id="maxPriceInput" type="number" min="0" step="0.01" placeholder="3000">
+                    </label>
+                    <label>
+                        <span>Дата заїзду</span>
+                        <input id="checkInInput" type="date">
+                    </label>
+                    <label>
+                        <span>Дата виїзду</span>
+                        <input id="checkOutInput" type="date">
+                    </label>
+                    <button class="accent-button" type="submit">Знайти номери</button>
+                </form>
+                <div id="selectedHotelMeta" class="metrics-grid"></div>
+                <div id="selectedHotelRooms" class="card-grid"></div>
+            </div>
+        </section>
+
+        <section id="clientWorkspace" class="panel hidden">
+            <div class="panel-heading">
+                <p class="section-kicker">Кабінет клієнта</p>
+                <h2>Мої бронювання, оплати та відгуки</h2>
+            </div>
+            <p class="section-note">У цьому блоці відображаються створені бронювання, стан оплати та можливість залишити відгук після завершення проживання.</p>
+            <button id="refreshBookingsButton" class="ghost-button" type="button">Оновити дані</button>
+            <p id="bookingMessage" class="feedback"></p>
+            <div id="bookingList" class="card-grid"></div>
+        </section>
+
+        <section id="profileWorkspace" class="panel hidden">
+            <div class="panel-heading">
+                <p class="section-kicker">Профіль</p>
+                <h2>Редагування власного облікового запису</h2>
+            </div>
+            <p class="section-note">Користувач будь-якої ролі може змінити ім'я, прізвище, телефон і адресу електронної пошти. Після зміни email потрібно буде увійти повторно.</p>
+            <form id="profileForm" class="stack-form">
+                <label>
+                    <span>Username</span>
+                    <input id="profileUsernameInput" type="text" readonly>
+                </label>
+                <label>
+                    <span>Ім'я</span>
+                    <input id="profileFirstNameInput" type="text" required>
+                </label>
+                <label>
+                    <span>Прізвище</span>
+                    <input id="profileLastNameInput" type="text" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input id="profileEmailInput" type="email">
+                </label>
+                <label>
+                    <span>Телефон</span>
+                    <input id="profilePhoneInput" type="text">
+                </label>
+                <button class="accent-button" type="submit">Зберегти зміни</button>
+                <p id="profileMessage" class="feedback"></p>
+            </form>
+            <div class="stack-form">
+                <h3>Локальний пароль</h3>
+                <p id="profilePasswordHint" class="section-note">Після встановлення локального пароля в цей самий акаунт можна входити як через Google, так і через username та пароль.</p>
+                <form id="profilePasswordForm" class="nested-form">
+                    <label>
+                        <span>Новий пароль</span>
+                        <input id="profilePasswordInput" type="password" minlength="6" required>
+                    </label>
+                    <label>
+                        <span>Підтвердження пароля</span>
+                        <input id="profilePasswordConfirmInput" type="password" minlength="6" required>
+                    </label>
+                    <button class="accent-button" type="submit">Задати локальний пароль</button>
+                    <p id="profilePasswordMessage" class="feedback"></p>
+                </form>
+            </div>
+            <div class="stack-form">
+                <h3>Баланс облікового запису</h3>
+                <p class="section-note">Оплата бронювань виконується з внутрішнього балансу користувача. Перед оплатою його можна поповнити.</p>
+                <div class="balance-card">
+                    <p>Поточний баланс</p>
+                    <strong id="profileBalanceValue">0,00 грн</strong>
+                </div>
+                <form id="balanceTopUpForm" class="nested-form">
+                    <label>
+                        <span>Сума поповнення</span>
+                        <input id="balanceTopUpAmountInput" type="number" min="0.01" step="0.01" placeholder="1000.00" required>
+                    </label>
+                    <button class="accent-button" type="submit">Поповнити баланс</button>
+                    <p id="balanceTopUpMessage" class="feedback"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="managerWorkspace" class="panel hidden">
+            <div class="panel-heading">
+                <p class="section-kicker">Кабінет менеджера</p>
+                <h2>Керування номерами та бронюваннями закріпленого готелю</h2>
+            </div>
+            <p class="section-note">Менеджер працює лише з тим готелем, до якого він прив'язаний: додає номери, переглядає бронювання та підтверджує або скасовує їх.</p>
+            <div class="owner-grid">
+                <form id="createRoomForm" class="stack-form">
+                    <h3>Додавання номера</h3>
+                    <label>
+                        <span>Готель</span>
+                        <select id="roomHotelSelect" required></select>
+                    </label>
+                    <label>
+                        <span>Номер кімнати</span>
+                        <input id="roomNumberInput" type="text" required>
+                    </label>
+                    <label>
+                        <span>Тип номера</span>
+                        <input id="roomTypeInput" type="text" placeholder="Deluxe / Suite">
+                    </label>
+                    <label>
+                        <span>Ціна за ніч</span>
+                        <input id="roomPriceInput" type="number" min="0" step="0.01" required>
+                    </label>
+                    <label>
+                        <span>Місткість</span>
+                        <input id="roomCapacityInput" type="number" min="1" required>
+                    </label>
+                    <label class="checkbox-line">
+                        <input id="roomAvailabilityInput" type="checkbox" checked>
+                        <span>Номер доступний для бронювання</span>
+                    </label>
+                    <button class="accent-button" type="submit">Додати номер</button>
+                    <p id="managerRoomMessage" class="feedback"></p>
+                </form>
+
+                <div class="stack-form">
+                    <h3>Мої готелі</h3>
+                    <p class="section-note">Тут відображаються готелі, закріплені за поточним менеджером.</p>
+                    <div id="managerHotelsList" class="card-grid"></div>
+                </div>
+            </div>
+            <div class="subtle-divider"></div>
+            <div class="panel-heading compact-heading">
+                <p class="section-kicker">Бронювання</p>
+                <h3>Керування бронюваннями</h3>
+            </div>
+            <button id="refreshManagedBookingsButton" class="ghost-button" type="button">Оновити бронювання готелю</button>
+            <p id="managerBookingMessage" class="feedback"></p>
+            <div id="managedBookingList" class="card-grid"></div>
+        </section>
+
+        <section id="adminWorkspace" class="panel hidden">
+            <div class="panel-heading">
+                <p class="section-kicker">Кабінет адміністратора</p>
+                <h2>Керування готелями та користувачами системи</h2>
+            </div>
+            <p class="section-note">Адміністратор створює готелі, призначає менеджерів, змінює ролі користувачів, блокує або видаляє облікові записи.</p>
+            <div class="owner-grid">
+                <form id="createHotelForm" class="stack-form">
+                    <h3>Додавання готелю</h3>
+                    <label>
+                        <span>ID менеджера готелю</span>
+                        <input id="hotelOwnerIdInput" type="number" min="1" required>
+                    </label>
+                    <label>
+                        <span>Назва готелю</span>
+                        <input id="hotelNameInput" type="text" required>
+                    </label>
+                    <label>
+                        <span>Адреса</span>
+                        <input id="hotelAddressInput" type="text" required>
+                    </label>
+                    <label>
+                        <span>Кількість зірок</span>
+                        <input id="hotelStarsInput" type="number" min="1" max="5" required>
+                    </label>
+                    <label>
+                        <span>Місто</span>
+                        <select id="hotelCitySelect" required></select>
+                    </label>
+                    <button class="accent-button" type="submit">Додати готель</button>
+                    <p id="adminHotelMessage" class="feedback"></p>
+                </form>
+
+                <div class="stack-form">
+                    <h3>Керування користувачами</h3>
+                    <p class="section-note">Доступні дії: зміна ролі, блокування, розблокування та видалення користувача.</p>
+                    <button id="refreshUsersButton" class="ghost-button" type="button">Оновити список користувачів</button>
+                    <p id="userAdminMessage" class="feedback"></p>
+                    <div id="userManagementList" class="card-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reportWorkspace" class="panel hidden">
+            <div class="panel-heading">
+                <p class="section-kicker">Звіти</p>
+                <h2>Аналітичні показники за обраний період</h2>
+            </div>
+            <p class="section-note">Блок формує узагальнену статистику бронювань, платежів і середнього рейтингу для менеджера готелю або адміністратора.</p>
+            <form id="reportForm" class="report-form">
+                <label>
+                    <span>Початок періоду</span>
+                    <input id="reportFromInput" type="date" required>
+                </label>
+                <label>
+                    <span>Кінець періоду</span>
+                    <input id="reportToInput" type="date" required>
+                </label>
+                <label id="reportOwnerField" class="hidden">
+                    <span>ID менеджера для деталізації</span>
+                    <input id="reportOwnerIdInput" type="number" min="1" placeholder="Необов'язково для адміністратора">
+                </label>
+                <button class="accent-button" type="submit">Сформувати звіт</button>
+            </form>
+            <p id="reportMessage" class="feedback"></p>
+            <div id="reportSummary" class="metrics-grid"></div>
+            <div id="reportHotels" class="card-grid"></div>
+        </section>
+    </main>
+</div>
+
+<script src="/app.js"></script>
+<script src="/app-overrides.js"></script>
+</body>
+</html>

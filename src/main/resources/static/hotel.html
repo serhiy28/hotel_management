@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Готель та його номери</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell">
+    <nav class="top-nav">
+        <a class="nav-link" href="/">Головна</a>
+        <a class="nav-link active" href="/hotel.html">Сторінка готелю</a>
+        <a class="nav-link" href="/login.html">Вхід і реєстрація</a>
+        <a class="nav-link" href="/audit.html">Журнал аудиту</a>
+    </nav>
+
+    <main class="detail-stack">
+        <section class="detail-header">
+            <div class="hero-copy">
+                <p class="eyebrow">Картка готелю</p>
+                <h1 id="hotelTitle">Завантаження даних готелю...</h1>
+                <p id="hotelSubtitle" class="hero-text">Тут можна переглянути номери конкретного готелю, застосувати фільтри та за потреби створити бронювання.</p>
+                <div id="hotelBadges" class="hero-tags"></div>
+            </div>
+            <div class="hero-status compact-status">
+                <div class="status-card">
+                    <p class="status-label">Стан сесії</p>
+                    <p id="sessionStatus" class="status-value">Гість</p>
+                    <p id="sessionHint" class="status-hint">Увійди в систему, щоб бронювати номери або переглядати власні заявки.</p>
+                    <div class="status-actions">
+                        <a id="loginPageButton" class="ghost-link" href="/login.html">Перейти до входу</a>
+                        <a id="homePageButton" class="ghost-link" href="/">Повернутися до каталогу</a>
+                    </div>
+                    <button id="logoutButton" class="ghost-button hidden" type="button">Вийти</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Огляд</p>
+                <h2>Інформація про готель</h2>
+            </div>
+            <p id="hotelPageMessage" class="feedback"></p>
+            <div id="hotelMetrics" class="metrics-grid"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Пошук номерів</p>
+                <h2>Фільтри для вибраного готелю</h2>
+            </div>
+            <p class="section-note">Вкажи параметри номера та, за потреби, дати проживання. Якщо користувач увійшов у систему як клієнт або адміністратор, доступний сценарій бронювання конкретного номера.</p>
+            <form id="roomFilterForm" class="search-form">
+                <label>
+                    <span>Тип номера</span>
+                    <input id="roomTypeInput" type="text" placeholder="Наприклад, Standard">
+                </label>
+                <label>
+                    <span>Місткість</span>
+                    <input id="capacityInput" type="number" min="1" placeholder="2">
+                </label>
+                <label>
+                    <span>Ціна від</span>
+                    <input id="minPriceInput" type="number" min="0" step="0.01" placeholder="1500">
+                </label>
+                <label>
+                    <span>Ціна до</span>
+                    <input id="maxPriceInput" type="number" min="0" step="0.01" placeholder="3000">
+                </label>
+                <label>
+                    <span>Дата заїзду</span>
+                    <input id="checkInInput" type="date">
+                </label>
+                <label>
+                    <span>Дата виїзду</span>
+                    <input id="checkOutInput" type="date">
+                </label>
+                <button class="accent-button" type="submit">Знайти номери</button>
+            </form>
+            <p id="roomFilterMessage" class="feedback"></p>
+            <div id="roomMetrics" class="metrics-grid"></div>
+            <div id="roomResults" class="card-grid"></div>
+        </section>
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Карта</p>
+                <h2>Розташування готелю</h2>
+            </div>
+            <p class="section-note">На карті відображається лише розташування готелю в межах цієї системи. Дані про номери, ціни та доступність беруться тільки з бази даних проєкту.</p>
+            <div id="hotelMapCard" class="map-card">
+                <div id="hotelMapCanvas" class="map-frame hidden"></div>
+                <iframe id="hotelMapFrame" class="map-frame hidden" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div id="hotelMapFallback" class="map-fallback hidden">
+                    <p>Карта тимчасово недоступна для цього готелю. Це не впливає на бронювання, ціни чи доступність номерів у системі.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="/hotel-details.js"></script>
+</body>
+</html>

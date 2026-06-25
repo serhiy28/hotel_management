@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід і реєстрація користувача</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell single-column-shell">
+    <nav class="top-nav">
+        <a class="nav-link" href="/">Головна</a>
+        <a class="nav-link active" href="/login.html">Вхід і реєстрація</a>
+        <a class="nav-link" href="/audit.html">Журнал аудиту</a>
+    </nav>
+
+    <main class="page-stack">
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Доступ до системи</p>
+                <h1>Вхід до системи та створення нового облікового запису</h1>
+            </div>
+            <p class="hero-text">
+                На цій сторінці зібрано обидва способи автентифікації: локальний вхід за ім'ям користувача та паролем,
+                а також додатковий вхід через Google. Самостійна локальна реєстрація не вимагає email на старті.
+            </p>
+            <div class="identity-card">
+                <p class="status-label">Поточна сесія</p>
+                <p id="identityTitle" class="status-value">Гість</p>
+                <p id="identityHint" class="status-hint">Увійди або створи акаунт, щоб працювати з бронюваннями, готелями та звітами.</p>
+            </div>
+        </section>
+
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Авторизація</p>
+                <h2>Локальний вхід</h2>
+            </div>
+            <p class="section-note">Для локального входу використовується ім'я користувача та пароль, збережені у базі даних.</p>
+            <form id="loginForm" class="stack-form">
+                <label>
+                    <span>Ім'я користувача</span>
+                    <input id="loginUsername" type="text" required>
+                </label>
+                <label>
+                    <span>Пароль</span>
+                    <input id="loginPassword" type="password" required>
+                </label>
+                <button class="accent-button" type="submit">Увійти</button>
+                <p id="loginMessage" class="feedback"></p>
+            </form>
+        </section>
+
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Google</p>
+                <h2>Вхід через Google</h2>
+            </div>
+            <p class="section-note">Google сам підтверджує email користувача. Під час першого входу система створить або прив'яже обліковий запис автоматично.</p>
+            <div class="stack-form">
+                <a id="googleLoginButton" class="accent-button" href="/oauth2/authorization/google">Увійти через Google</a>
+                <p id="oauthMessage" class="feedback"></p>
+            </div>
+        </section>
+
+        <section class="page-card">
+            <div class="panel-heading">
+                <p class="section-kicker">Реєстрація</p>
+                <h2>Створення нового локального користувача</h2>
+            </div>
+            <p class="section-note">Система підтримує дві ролі для самостійної локальної реєстрації: клієнт і менеджер готелю.</p>
+            <form id="registerForm" class="stack-form">
+                <label>
+                    <span>Роль</span>
+                    <select id="registerRole">
+                        <option value="CLIENT">Клієнт</option>
+                        <option value="HOTEL_OWNER">Менеджер готелю</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Ім'я користувача</span>
+                    <input id="registerUsername" type="text" required>
+                </label>
+                <label>
+                    <span>Ім'я</span>
+                    <input id="registerFirstName" type="text" required>
+                </label>
+                <label>
+                    <span>Прізвище</span>
+                    <input id="registerLastName" type="text" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input id="registerEmail" type="email" placeholder="Необов'язково для локального акаунта">
+                </label>
+                <label>
+                    <span>Пароль</span>
+                    <input id="registerPassword" type="password" required>
+                </label>
+                <label>
+                    <span>Телефон</span>
+                    <input id="registerPhone" type="text" placeholder="+380...">
+                </label>
+                <button class="accent-button" type="submit">Створити акаунт</button>
+                <p id="registerMessage" class="feedback"></p>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script src="/login.js"></script>
+</body>
+</html>

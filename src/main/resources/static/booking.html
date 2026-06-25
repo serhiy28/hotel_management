@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деталі бронювання</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-shell">
+    <nav class="top-nav">
+        <a class="nav-link" href="/">Головна</a>
+        <a class="nav-link" href="/hotel.html">Сторінка готелю</a>
+        <a class="nav-link active" href="/booking.html">Деталі бронювання</a>
+        <a class="nav-link" href="/login.html">Вхід і реєстрація</a>
+        <a class="nav-link" href="/audit.html">Журнал аудиту</a>
+    </nav>
+
+    <main class="detail-stack">
+        <section class="detail-header">
+            <div class="hero-copy">
+                <p class="eyebrow">Картка бронювання</p>
+                <h1 id="bookingTitle">Завантаження деталей бронювання...</h1>
+                <p id="bookingSubtitle" class="hero-text">На цій сторінці відображаються дані бронювання, пов’язаний готель, номер, оплата та відгук.</p>
+                <div id="bookingBadges" class="hero-tags"></div>
+            </div>
+            <div class="hero-status compact-status">
+                <div class="status-card">
+                    <p class="status-label">Стан сесії</p>
+                    <p id="sessionStatus" class="status-value">Гість</p>
+                    <p id="sessionHint" class="status-hint">Увійди в систему, щоб працювати з деталями бронювання, оплатою та відгуком.</p>
+                    <div class="status-actions">
+                        <a id="loginPageButton" class="ghost-link" href="/login.html">Перейти до входу</a>
+                        <a id="hotelPageButton" class="ghost-link hidden" href="/hotel.html">Сторінка готелю</a>
+                    </div>
+                    <button id="logoutButton" class="ghost-button hidden" type="button">Вийти</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Бронювання</p>
+                <h2>Основна інформація</h2>
+            </div>
+            <p id="bookingPageMessage" class="feedback"></p>
+            <div id="bookingMetrics" class="metrics-grid"></div>
+            <div id="bookingActions" class="card-actions"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Готель</p>
+                <h2>Інформація про готель</h2>
+            </div>
+            <div id="hotelInfoCard" class="entity-card"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Номер</p>
+                <h2>Інформація про номер</h2>
+            </div>
+            <div id="roomInfoCard" class="entity-card"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Оплата</p>
+                <h2>Стан оплати бронювання</h2>
+            </div>
+            <div id="paymentInfoCard" class="entity-card"></div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Відгук</p>
+                <h2>Оцінка проживання</h2>
+            </div>
+            <div id="reviewInfoCard" class="entity-card"></div>
+            <form id="reviewForm" class="stack-form hidden">
+                <label>
+                    <span>Оцінка</span>
+                    <input id="reviewRatingInput" type="number" min="1" max="5" required>
+                </label>
+                <label>
+                    <span>Коментар</span>
+                    <textarea id="reviewCommentInput" placeholder="Поділись враженнями від проживання"></textarea>
+                </label>
+                <button class="accent-button" type="submit">Зберегти відгук</button>
+                <p id="reviewMessage" class="feedback"></p>
+            </form>
+        </section>
+        <section class="panel">
+            <div class="panel-heading">
+                <p class="section-kicker">Карта</p>
+                <h2>Міні-карта готелю</h2>
+            </div>
+            <div id="bookingMapCard" class="map-card compact-map-card">
+                <div id="bookingMapCanvas" class="map-frame compact-map-frame hidden"></div>
+                <iframe id="bookingMapFrame" class="map-frame compact-map-frame hidden" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div id="bookingMapFallback" class="map-fallback hidden">
+                    <p>Міні-карта тимчасово недоступна. Дані про це бронювання, номер і готель залишаються актуальними в системі.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="/booking-details.js"></script>
+</body>
+</html>

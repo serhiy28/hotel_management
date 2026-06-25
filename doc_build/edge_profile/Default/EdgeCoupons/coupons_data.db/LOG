@@ -1,0 +1,6 @@
+2026/04/28-23:18:22.945 4914 Reusing MANIFEST C:\Users\Serhiy\IdeaProjects\hotel_management\doc_build\edge_profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/28-23:18:22.948 4914 Recovering log #4
+2026/04/28-23:18:22.948 4914 Reusing old log C:\Users\Serhiy\IdeaProjects\hotel_management\doc_build\edge_profile\Default\EdgeCoupons/coupons_data.db/000004.log 
+2026/04/28-23:18:25.177 2700 Level-0 table #8: started
+2026/04/28-23:18:25.182 2700 Level-0 table #8: 682323 bytes OK
+2026/04/28-23:18:25.186 2700 Delete type=0 #4
