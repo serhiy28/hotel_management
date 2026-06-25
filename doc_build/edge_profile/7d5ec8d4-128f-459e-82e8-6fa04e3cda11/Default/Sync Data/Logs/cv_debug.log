@@ -1,3 +1,0 @@
-{"logTime": "0428/202237", "correlationVector":"8GDs2cuNLrtNPGxw/oEvwg.1","action":"SyncServerConnectionManagerRequest", "result":"SYNC_SERVER_OK", "context":{"environment":"Prod_germanywestcentral_prod-s01-010-eur-germanywestcentral", "migrationStage":"NotStarted", "server":"akswtt00000001b"}}
-{"logTime": "0428/202237", "correlationVector":"8GDs2cuNLrtNPGxw/oEvwg.2","action":"ProcessGetUpdates", "result":"Done", "context":{"dataType":"Encryption Keys", "deleted":"0", "process_failed_to_decrypt":"0", "process_pending_decryption":"0", "process_success":"1", "total":"1"}}
-{"logTime": "0428/202238", "correlationVector":"","action":"SyncServerConnectionManagerRequest", "result":"CONNECTION_UNAVAILABLE", "context":{"error_type":"net_error_code", "error_value":"-3"}}

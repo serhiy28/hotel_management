@@ -1,5 +1,0 @@
-2026/04/28-23:22:31.420 50d0 Creating DB C:\Users\Serhiy\IdeaProjects\hotel_management\doc_build\edge_profile\7d5ec8d4-128f-459e-82e8-6fa04e3cda11\Default\EdgeCoupons/coupons_data.db since it was missing.
-2026/04/28-23:22:31.445 50d0 Reusing MANIFEST C:\Users\Serhiy\IdeaProjects\hotel_management\doc_build\edge_profile\7d5ec8d4-128f-459e-82e8-6fa04e3cda11\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
-2026/04/28-23:22:37.220 2a4c Level-0 table #5: started
-2026/04/28-23:22:37.226 2a4c Level-0 table #5: 682140 bytes OK
-2026/04/28-23:22:37.229 2a4c Delete type=0 #3
